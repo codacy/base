@@ -7,7 +7,7 @@
 ## Contents
 
 Dockerfile describing a docker containing:
-- Amazon Corretto on Amazon Linux 2023 (`amazoncorretto:<N>-al2023-headless`)
+- Amazon Corretto on Amazon Linux 2027 (`amazoncorretto:<N>-al2027-headless`)
 - Available Java versions (tags `jre17-<version>` and `jre25-<version>`):
   - Corretto 17
   - Corretto 25 (also tagged `latest`)
